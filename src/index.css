@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  --bg: var(--color-background);
+  --ink: var(--color-foreground);
+  --muted: var(--color-muted);
+  --accent: var(--color-accent);
+  --line: var(--color-border);
+  --stage-h: 46svh;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.45em;
+  color: var(--ink);
+}
+
+h1 {
+  font-size: clamp(42px, 6.4vw, 84px);
+  font-weight: 500;
+}
+
+h2 {
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 500;
+}
+
+h3 {
+  font-size: 19px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.25em;
+}
+
+p {
+  margin: 0 0 1em;
+  color: var(--muted);
+}
+
+a {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-ring);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
