@@ -154,7 +154,7 @@ export default function App() {
             <div className="inner">
               <Reveal className="copy">
                 <h2>Built to your standards.</h2>
-                <p>Our solutions follow your specifications, standards tables and project workflows, and our tools are already in use with EPC and engineering clients in Mumbai, Thane and Bengaluru.</p>
+                <p>Our solutions follow your specifications, standards tables and project workflows, and our tools are already in use with EPC and engineering clients in Mumbai and Bengaluru.</p>
               </Reveal>
             </div>
           </section>

@@ -54,7 +54,7 @@ export const products: Project[] = [
     name: 'Cloud-DCI',
     tags: 'Project document control index',
     text: 'A web-based tool for end-to-end management of project transmittals to clients, vendors, fabricators, site teams and procurement. Cloud-DCI gives real-time visibility of the master document list, tracks the status of every document, and provides graphical monitoring of approval codes.',
-    meta: 'Proof of concept · JNK Industries, Thane',
+    meta: 'Status · Proof of concept',
     shots: [
       { src: dciHome, alt: 'Cloud-DCI home screen', caption: 'Cloud-DCI home screen', w: 1280, h: 648 },
       { src: dciSequence, alt: 'Cloud-DCI transmittal sequence diagram between controller, engineering and vendor', caption: 'Transmittal sequence diagram', w: 483, h: 435 },
@@ -119,7 +119,7 @@ export const furtherExperience = [
 export const reasons = [
   { name: 'Engineers who code', text: 'Our developers understand piping, supports, isometrics and document control, so requirements are understood quickly and correctly.' },
   { name: 'Multi-platform expertise', text: 'One partner for Autodesk, Bentley and Hexagon customization, plus web applications and Microsoft cloud solutions.' },
-  { name: 'Proven in live projects', text: 'Tools already in use with EPC and engineering clients in Mumbai, Thane and Bengaluru.' },
+  { name: 'Proven in live projects', text: 'Tools already in use with EPC and engineering clients in Mumbai and Bengaluru.' },
   { name: 'Built to your standards', text: 'Solutions follow your specifications, standards tables and project workflows.' },
   { name: 'Flexible engagement', text: 'Custom development, product licensing once a solution is productized, engineering job work or dedicated manpower.' },
   { name: 'Enterprise, data and AI depth', text: 'A team with 28+ years of enterprise delivery on Microsoft Azure, SharePoint, Power Platform and .NET, now extended with AI agents and modern data platforms.' },
